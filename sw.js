@@ -16,7 +16,7 @@ self.addEventListener('fetch', e => {
     e.respondWith((async () => {
       try {
         const res = await fetch(req)
-        if (res.ok) { const c = await caches.open(CACHE); await c.put('/', res.clone()) }
+        if (res.ok && url.pathname === '/') { const c = await caches.open(CACHE); await c.put('/', res.clone()) }
         return res
       } catch { return (await caches.match('/')) || Response.error() }
     })())
