@@ -13,15 +13,21 @@
     <title>PingJet · SMS texting for land and luxury investors</title>
     <meta name="description" content="PingJet is an SMS texting platform for land and luxury real estate investors. Send text campaigns to property owners, get hot replies first and send cash offers in one click." />
     <style>html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;background:#00081f}</style>
+    <!-- Opened from the home screen icon: the plane flies while the first file is on the way, instead of a blank screen.
+         The same flight as ui/loading.tsx (Flight), small enough to be in the page itself. -->
+    <style>.boot{display:none}@media (display-mode:standalone){.boot{color:#b9c1ff;background:#00081f;place-items:center;display:grid;position:fixed;inset:0}.boot div{opacity:0;width:200px;height:84px;animation:.4s .25s forwards boot-in;position:relative}.boot svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;position:absolute;top:0;left:0}.boot svg+svg{offset-path:path("M8 72C52 74 86 66 105 45C122 26 105 7 91 19C75 33 104 61 142 46C164 37 178 25 192 11");offset-rotate:auto 42deg;animation:2.6s infinite boot-fly}}@keyframes boot-in{to{opacity:1}}@keyframes boot-fly{0%{offset-distance:0%;opacity:0;animation-timing-function:cubic-bezier(.4,.1,.55,.95)}10%{opacity:1}80%{offset-distance:100%;opacity:1}90%,to{offset-distance:100%;opacity:0}}@media (prefers-reduced-motion:reduce){.boot svg+svg{offset-distance:100%;animation:none}}</style>
     <link rel="icon" type="image/png" href="/assets/pingjet-icon-CT4-07OL.png" />
     <meta name="claude:search" content="PingJet: a landing page and an SMS marketing platform for land investors. The page opens on a dark navy marketing site with a live text thread on a phone, a dot map of the US, features, pricing and FAQ, and a Log in button that opens a password card. Inside: inbox, bulk texting campaigns with batches and drips, contacts and lists, templates, opt-out compliance, a deal pipeline, reporting and a US map of where campaigns were sent and how fresh each county is. Similar to Smarter Contact or other real estate texting CRMs." />
-    <script type="module" crossorigin src="/assets/index-BpRin1sr.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DS7CLMKH.css">
-    <link rel="modulepreload" crossorigin href="/assets/App-C90XthUL.js">
+    <script type="module" crossorigin src="/assets/index-041ZjOS_.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CbmZPeQ7.css">
+    <link rel="modulepreload" crossorigin href="/assets/App-BFu8Z7Sp.js">
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/inter-latin-wght-normal-B-_oQOMI.woff2">
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/poppins-latin-700-normal-Qrb0O0WB.woff2">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="boot" role="status" aria-label="Opening PingJet"><div>
+      <svg width="200" height="84" stroke-width="1.6" stroke-dasharray=".1 7" opacity=".35"><path d="M8 72C52 74 86 66 105 45C122 26 105 7 91 19C75 33 104 61 142 46C164 37 178 25 192 11" /></svg>
+      <svg width="26" height="26" viewBox="0 0 32 32" stroke-width="2.6"><path d="M27.2 4.6 4.9 13.4c-.9.4-.9 1.6 0 1.9l7.9 3.1 3.6 7.6c.4.9 1.7.9 2.1 0l9.9-20c.4-.9-.4-1.8-1.2-1.4ZM12.8 18.4 27.6 4.8" /></svg>
+    </div></div></div>
   </body>
 </html>
