@@ -3,6 +3,7 @@ main.wide { max-width: 980px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .vs-wrap { overflow-x: auto; margin: 8px 0 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); }
 .vs { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+.vs.many { font-size: 13px; min-width: 1100px; } .vs.many th, .vs.many td { padding: 9px 8px; } .vs.many tbody th[scope=row] { position: sticky; left: 0; background: var(--card); min-width: 200px; }
 .vs th, .vs td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: center; }
 .vs tbody th[scope=row] { text-align: left; font-weight: 500; color: var(--ink); }
 .vs thead th { font-size: 13.5px; color: var(--soft); padding: 14px; }
