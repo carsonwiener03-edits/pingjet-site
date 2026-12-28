@@ -1,0 +1,22 @@
+/* Comparison pages (/compare/), on top of legal.css. Written for search engines and people, no scripts. */
+main.wide { max-width: 980px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.vs-wrap { overflow-x: auto; margin: 8px 0 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); }
+.vs { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+.vs th, .vs td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: center; }
+.vs tbody th[scope=row] { text-align: left; font-weight: 500; color: var(--ink); }
+.vs thead th { font-size: 13.5px; color: var(--soft); padding: 14px; }
+.vs .pj { background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--accent); font-weight: 700; }
+.vs tr.g th { text-align: left; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); padding-top: 18px; }
+.vs .y { color: #12b76a; font-weight: 800; } .vs .pj .y { color: var(--accent); }
+.vs .n { color: var(--soft); opacity: .6; }
+.vs td { color: var(--soft); }
+.cta { display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 18px 22px; border-radius: 16px; background: #000d30; color: #fff; margin: 8px 0 10px; }
+.cta b { display: block; } .cta span { color: #b9c1ff; font-size: 14.5px; }
+.btn { display: inline-block; padding: 11px 20px; border-radius: 999px; background: #222bfb; color: #fff !important; font-weight: 600; text-decoration: none; }
+.cards { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.cards a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; }
+.cards b { display: block; color: var(--ink); } .cards span { font-size: 14px; color: var(--soft); }
+.src { font-size: 14px; }
+.fine { margin-top: 36px; font-size: 13px; color: var(--soft); }
+.top-in, footer .in { max-width: 980px; }
