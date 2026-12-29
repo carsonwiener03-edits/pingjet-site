@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PingJet//Live launch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:live-2027-01-18@pingjet.ai
+DTSTAMP:20261229T000000Z
+DTSTART:20270119T000000Z
+DTEND:20270119T010000Z
+SUMMARY:PingJet goes live on YouTube
+DESCRIPTION:The first ever PingJet launch\, with Carson\, Jackson\, Tyson 
+ and Matthew. The first 100 users lock in $897 a month for life\, and two 
+ people win a free year. Watch here: https://pingjet.ai/live/
+LOCATION:https://pingjet.ai/live/
+URL:https://pingjet.ai/live/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PingJet goes live on YouTube
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PingJet goes live on YouTube
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
