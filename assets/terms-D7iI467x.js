@@ -1,0 +1,1 @@
+var e=`I got this list legally, and I have the consent the law requires to contact the people on it. That is my responsibility, not PingJet's.`;export{e as t};

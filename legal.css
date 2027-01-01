@@ -32,3 +32,5 @@ footer a { color: var(--soft); }
 
 /* Clear of the camera on a phone turned sideways, and of the side column on iPhone Duo */
 body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+/* A section opened from the list stops below the top bar. */
+html { scroll-padding-top: 84px; } .toc li:first-child { margin-top: 0; }
