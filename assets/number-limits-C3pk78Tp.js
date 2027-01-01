@@ -1,0 +1,1 @@
+import{Tt as e}from"./index-BN7HK8up.js";var t={name:`gauge`,size:24,node:[[`path`,{d:`m12 14 4-4`,key:`9kzdfg`}],[`path`,{d:`M3.34 19a10 10 0 1 1 17.32 0`,key:`19p75a`}]]};t.node;var n=e(t),r=[50,75,100,150,200],i=(e,t)=>e.warm?.startsAt&&Date.parse(e.warm.startsAt)>t?0:Math.min(e.dailyCap,e.warm?.today??1/0);export{i as n,n as r,r as t};
